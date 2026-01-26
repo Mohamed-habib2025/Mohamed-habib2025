@@ -24,10 +24,11 @@
 ## 🌟 About Me  
 
 - 🧠 Passionate about **Frontend Development** and **Modern Web Design**  
-- ⚛️ Experienced in **React.js**, **Next.js**, **Tailwind CSS**, and **Vite**  
+- ⚛️ Experienced in **React.js**, **Next.js**, **TypeScript**, **Tailwind CSS**, and **Vite**  
 - 🌐 Built projects like **E-commerce**, **Admin Dashboard**, **Portfolio**, and **Online Blood Bank**  
 - 🧩 Interested in **state management** using **Redux Toolkit** and **Context API**  
-- 💡 Constantly improving UI design and exploring **creative animations**  
+- 🔌 Comfortable working with **REST APIs**, testing and debugging requests using **Postman**  
+- 💡 Constantly improving UI design and exploring **creative animations**   
 
 ---
 
@@ -37,6 +38,7 @@
 ![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=for-the-badge&logo=html5&logoColor=ffffff)
 ![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=for-the-badge&logo=css3)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=for-the-badge&logo=javascript&logoColor=000000)
+![TypeScript](https://img.shields.io/badge/-TypeScript-%23007ACC?style=for-the-badge&logo=typescript&logoColor=ffffff)
 ![React](https://img.shields.io/badge/-React-%23282C34?style=for-the-badge&logo=react)
 ![Next.js](https://img.shields.io/badge/-Next.js-%23000000?style=for-the-badge&logo=nextdotjs)
 ![Vite](https://img.shields.io/badge/-Vite-%23646CFF?style=for-the-badge&logo=vite&logoColor=ffffff)
@@ -48,6 +50,7 @@
 ![Git](https://img.shields.io/badge/-Git-%23F05032?style=for-the-badge&logo=git&logoColor=%23ffffff)
 ![GitHub](https://img.shields.io/badge/-GitHub-%23181717?style=for-the-badge&logo=github)
 ![VSCode](https://img.shields.io/badge/-VSCode-%23007ACC?style=for-the-badge&logo=visual-studio-code)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=ffffff)
 ![Figma](https://img.shields.io/badge/-Figma-%23F24E1E?style=for-the-badge&logo=figma&logoColor=ffffff)
 ![Netlify](https://img.shields.io/badge/-Netlify-%2300C7B7?style=for-the-badge&logo=netlify&logoColor=ffffff)
 ![Vercel](https://img.shields.io/badge/-Vercel-%23ffffff?style=for-the-badge&logo=vercel&logoColor=000000)
@@ -56,9 +59,11 @@
 
 ## 🔥 Currently Working On  
 
-- 🎓 **Graduation Project:** Online Blood Bank App (React + Tailwind + API + Redux)  
-- 💼 **Portfolio Website:** Built with **Next.js** and **TailwindCSS**  
-- ✨ Learning and applying **Framer Motion** for smooth UI animations  
+- 🎓 **Graduation Project:** Online Blood Bank App  
+  *(React + TypeScript + Tailwind + REST API + Redux Toolkit)*  
+- 💼 **Portfolio Website:** Built with **Next.js**, **TypeScript**, and **TailwindCSS**  
+- 🧪 Testing and validating APIs using **Postman** to ensure clean and reliable data flow  
+- ✨ Learning and applying **Framer Motion** for smooth UI animations 
 
 ---
 
