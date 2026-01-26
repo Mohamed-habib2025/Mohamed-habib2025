@@ -61,7 +61,7 @@
 
 - 🎓 **Graduation Project:** Online Blood Bank App  
   *(React + TypeScript + Tailwind + REST API + Redux Toolkit)*  
-- 💼 **Portfolio Website:** Built with **Next.js**, **TypeScript**, and **TailwindCSS**  
+- 💼 **Portfolio Website:** Built with **React.js**, and **TailwindCSS**  
 - 🧪 Testing and validating APIs using **Postman** to ensure clean and reliable data flow  
 - ✨ Learning and applying **Framer Motion** for smooth UI animations 
 
