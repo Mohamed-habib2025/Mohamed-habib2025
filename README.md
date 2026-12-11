@@ -56,6 +56,7 @@
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
@@ -70,14 +71,15 @@
 
 ---
 
-🔥 Currently Working On
 
-🎓 Graduation Project: Online Blood Bank App
-(React + TypeScript + Tailwind CSS + REST API + Redux Toolkit)
-💻 Backend Development: Building RESTful APIs using Node.js, Express.js, and MongoDB
-🗄️ Learning and applying database concepts using MongoDB, Mongoose, and MySQL
-🔐 Implementing backend features such as Authentication, Authorization, Validation, and Error Handling
-🌐 Developing and improving full-stack web applications by integrating frontend and backend technologies
+## 🔥 Currently Working On
+
+- 🎓 **Graduation Project:** Online Blood Bank App  
+  *(React + TypeScript + Tailwind CSS + REST API + Redux Toolkit)*
+- 💻 **Backend Development:** Building RESTful APIs using **Node.js**, **Express.js**, and **MongoDB**.
+- 🗄️ Learning and applying database concepts using **MongoDB**, **Mongoose**, and **MySQL**.
+- 🔐 Implementing backend features such as **Authentication**, **Authorization**, **Validation**, and **Error Handling**.
+- 🌐 Developing and improving full-stack web applications by integrating frontend and backend technologies.
 
 ---
 
