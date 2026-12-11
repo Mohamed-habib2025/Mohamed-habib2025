@@ -14,22 +14,24 @@
 
 ---
 
-💻 **Frontend Developer** | ⚛️ React & Next.js Enthusiast | 🎨 UI/UX Lover  
+💻 Full Stack Developer | ⚛️ React & Next.js | 🟢 Node.js & Express.js
 
-🚀 I’m passionate about turning creative ideas into modern, responsive, and high-performance web applications.  
-🎯 Focused on crafting clean UI, smooth animations, and scalable front-end architectures.  
+🚀 I'm passionate about building modern, responsive, and scalable web applications from frontend to backend.
+🎯 Focused on creating clean user interfaces, developing reliable REST APIs, and building efficient server-side applications.
 
 ---
 
 ## 🌟 About Me  
 
-- 🧠 Passionate about **Frontend Development** and **Modern Web Design**  
-- ⚛️ Experienced in **React.js**, **Next.js**, **TypeScript**, **Tailwind CSS**, and **Vite**  
-- 🌐 Built projects like **E-commerce**, **Admin Dashboard**, **Portfolio**, and **Online Blood Bank**  
-- 🧩 Interested in **state management** using **Redux Toolkit** and **Context API**  
-- 🔌 Comfortable working with **REST APIs**, testing and debugging requests using **Postman**  
-- 💡 Constantly improving UI design and exploring **creative animations**   
-
+🧠 Passionate about Full Stack Web Development and building end-to-end web applications
+⚛️ Experienced in React.js, Next.js, TypeScript, Tailwind CSS, and Vite
+🟢 Working with Node.js and Express.js to build backend applications and RESTful APIs
+🗄️ Working with MongoDB and MySQL, with knowledge of SQL and database fundamentals
+🔐 Learning and implementing backend concepts such as Authentication, Authorization, Middleware, and Data Validation
+🌐 Built projects like E-commerce, Admin Dashboard, Portfolio, and Online Blood Bank
+🧩 Interested in state management using Redux Toolkit and Context API
+🔌 Experienced in integrating REST APIs and testing requests using Postman
+💡 Continuously learning and improving my skills across the full web development stack
 ---
 
 
@@ -66,13 +68,14 @@
 
 ---
 
-## 🔥 Currently Working On  
+🔥 Currently Working On
 
-- 🎓 **Graduation Project:** Online Blood Bank App  
-  *(React + TypeScript + Tailwind + REST API + Redux Toolkit)*  
-- 💼 **Portfolio Website:** Built with **React.js**, and **TailwindCSS**  
-- 🧪 Testing and validating APIs using **Postman** to ensure clean and reliable data flow  
-- ✨ Learning and applying **Framer Motion** for smooth UI animations 
+🎓 Graduation Project: Online Blood Bank App
+(React + TypeScript + Tailwind CSS + REST API + Redux Toolkit)
+💻 Backend Development: Building RESTful APIs using Node.js, Express.js, and MongoDB
+🗄️ Learning and applying database concepts using MongoDB, Mongoose, and MySQL
+🔐 Implementing backend features such as Authentication, Authorization, Validation, and Error Handling
+🌐 Developing and improving full-stack web applications by integrating frontend and backend technologies
 
 ---
 
