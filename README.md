@@ -23,15 +23,15 @@
 
 ## 🌟 About Me  
 
-🧠 Passionate about Full Stack Web Development and building end-to-end web applications
-⚛️ Experienced in React.js, Next.js, TypeScript, Tailwind CSS, and Vite
-🟢 Working with Node.js and Express.js to build backend applications and RESTful APIs
-🗄️ Working with MongoDB and MySQL, with knowledge of SQL and database fundamentals
-🔐 Learning and implementing backend concepts such as Authentication, Authorization, Middleware, and Data Validation
-🌐 Built projects like E-commerce, Admin Dashboard, Portfolio, and Online Blood Bank
-🧩 Interested in state management using Redux Toolkit and Context API
-🔌 Experienced in integrating REST APIs and testing requests using Postman
-💡 Continuously learning and improving my skills across the full web development stack
+🧠 Passionate about Full Stack Web Development and building end-to-end web applications.
+⚛️ Experienced in React.js, Next.js, TypeScript, Tailwind CSS, and Vite.
+🟢 Working with Node.js and Express.js to build backend applications and RESTful APIs.
+🗄️ Working with MongoDB and MySQL, with knowledge of SQL and database fundamentals.
+🔐 Learning and implementing backend concepts such as Authentication, Authorization, Middleware, and Data Validation.
+🌐 Built projects like E-commerce, Admin Dashboard, Portfolio, and Online Blood Bank.
+🧩 Interested in state management using Redux Toolkit and Context API.
+🔌 Experienced in integrating REST APIs and testing requests using Postman.
+💡 Continuously learning and improving my skills across the full web development stack.
 ---
 
 
@@ -82,7 +82,7 @@
 ## ✨ Animated Typing Section  
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00C7B7&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+%26+Next.js+Enthusiast;UI%2FUX+Lover;Building+Modern+Web+Apps+With+Style!" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00C7B7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%26+Next.js+Enthusiast;Node.js+%26+Express.js;Building+Modern+Web+Applications!" alt="Typing Animation" />
 </p>
 
 ---
