@@ -21,17 +21,19 @@
 
 ---
 
-## 🌟 About Me  
 
-🧠 Passionate about Full Stack Web Development and building end-to-end web applications.
-⚛️ Experienced in React.js, Next.js, TypeScript, Tailwind CSS, and Vite.
-🟢 Working with Node.js and Express.js to build backend applications and RESTful APIs.
-🗄️ Working with MongoDB and MySQL, with knowledge of SQL and database fundamentals.
-🔐 Learning and implementing backend concepts such as Authentication, Authorization, Middleware, and Data Validation.
-🌐 Built projects like E-commerce, Admin Dashboard, Portfolio, and Online Blood Bank.
-🧩 Interested in state management using Redux Toolkit and Context API.
-🔌 Experienced in integrating REST APIs and testing requests using Postman.
-💡 Continuously learning and improving my skills across the full web development stack.
+## 🌟 About Me
+
+- 🧠 Passionate about **Full Stack Web Development** and building end-to-end web applications.
+- ⚛️ Experienced in **React.js**, **Next.js**, **TypeScript**, **Tailwind CSS**, and **Vite**.
+- 🟢 Working with **Node.js** and **Express.js** to build backend applications and RESTful APIs.
+- 🗄️ Working with **MongoDB** and **MySQL**, with knowledge of **SQL** and database fundamentals.
+- 🔐 Learning and implementing backend concepts such as **Authentication**, **Authorization**, **Middleware**, and **Data Validation**.
+- 🌐 Built projects like **E-commerce**, **Admin Dashboard**, **Portfolio**, and **Online Blood Bank**.
+- 🧩 Interested in state management using **Redux Toolkit** and **Context API**.
+- 🔌 Experienced in integrating REST APIs and testing requests using **Postman**.
+- 💡 Continuously learning and improving my skills across the full web development stack.
+
 ---
 
 
